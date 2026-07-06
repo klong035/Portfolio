@@ -1,0 +1,113 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2818
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;\f1\fswiss\fcharset0 Helvetica-Bold;\f2\froman\fcharset0 Times-Roman;
+}
+{\colortbl;\red255\green255\blue255;\red5\green68\blue254;\red0\green0\blue0;}
+{\*\expandedcolortbl;;\cssrgb\c0\c38136\c99824;\cssrgb\c0\c0\c0;}
+\paperw16840\paperh23820\margl1440\margr1440\vieww11820\viewh8700\viewkind0
+\pard\tx566\tx1133\tx1700\tx2267\tx2834\tx3401\tx3968\tx4535\tx5102\tx5669\tx6236\tx6803\pardirnatural\partightenfactor0
+
+\f0\fs24 \cf0 The content inside accordion under objects for the moment. Text is taken directly from the google sheets. Can we add some formatting options? In my Section1Text:  can you make \'93What is it:\'94  and \'93The inspiration & Interaction:\'94 Bold. Do I need to edit inside the google sheets? Or do we edit the css and js file.\
+\
+\
+Do not enter plan mode. Please update main.js so the carousel automatically pulls its array of images from a new Google Sheet column called 'carouselimages'. Use JavaScript's .split(',') function to split the text in that cell by commas into an array. If the column is empty or only has one image, safely fall back to using the main 'imageurl' column data. Delete the hardcoded projectImages dictionary object. Also what is the recommended dimension and aspect ration for the carousel? For me to crop my images. \
+\
+Image file names to be placed inside google sheets\
+Provide me with the accurate names to be placed into the google sheets. Here is the file paths and file names for each project starting with objects for the moment\
+images/objects-for-the-moment/\
+ alldevice.jpg, setup01.jpg, Device01.jpg, Device02.jpg, Device03-01.jpg, Device03-02.jpg\
+\
+images/embrace-the-itch/itch01.jpg, images/embrace-the-itch/itch02.jpg, images/embrace-the-itch/itch03.jpeg, images/embrace-the-itch/itch04.jpg, images/embrace-the-itch/itch05.jpg\
+\
+images/calm-in-chaos/chaos01.jpg\
+\
+images/design-mindsets-playbook/Hero-design-mindsets.png, images/design-mindsets-playbook/Photo1.png, images/design-mindsets-playbook/Photo2.png, images/design-mindsets-playbook/Photo3.png, images/design-mindsets-playbook/Photo4.png\
+\
+images/Glitch/Glitch-cover.png, images/Glitch/Glitch-overview.png\
+\
+images/yokai/cover.JPG, images/yokai/cover.JPG, images/yokai/tanuki01.JPG, images/yokai/tanuki02.JPG, images/yokai/onna.JPG, images/yokai/biwa01.JPG, images/yokai/biwa02.JPG\
+\
+\
+3/7/26\
+\
+Do not enter plan mode. We have finalized our unified portfolio data structure supporting three distinct templates based on the 'LayoutType' column in our Google Sheet: 'accordion', 'linear', and 'carousel'. Please update main.js, index.html, and style.css:\
+\
+1. ACCORDION LAYOUT: If LayoutType is 'accordion', keep the top hero description block, the 2-column 'CoreText' narrative, and the dynamic dropdown accordions (mapping Section1Title/Text/Image up to Section3) exactly as they are.\
+2. LINEAR LAYOUT: If LayoutType is 'linear', skip the top carousel and accordions entirely. Create a vertical case-study engine that loops sequentially from 1 to 5 through the 'ImageX' and 'ImageXText' pairs. If both image and text exist, render them in a balanced 2-column split. If only the image cell has data and the text cell is empty, render the graphic as a full-width block down the page.\
+3. CAROUSEL LAYOUT: If LayoutType is 'carousel', dedicated the top block to a split layout: a clean editorial text column on one side, and an interactive image carousel on the other side that dynamically parses the comma-separated URLs from the 'CarouselImages' cell.\
+4. ROBUST HANDLING: Ensure the script parses all new columns safely, allows HTML tags to render inside the text variables, and cleanly skips any empty spreadsheet fields without creating broken layouts or phantom spacing. Update style.css to keep margins, padding, and type treatments unified across all three visual systems.\
+\
+Do not enter plan mode. We want to display metadata details below the year indicator with active hyperlinks for collaborators based on itch-layout.png and object-layout.png. Look at the text below the year. Please update main.js and style.css:\
+\
+1. HTML PLACEMENT & HYPERLINKS: In main.js, look at the '.detail-text' render blocks for both layouts. Right below the '.detail-year' element, inject containers for the 'Institution' text and the 'Collaborators' text. If 'project.collaboratorlink' exists in the spreadsheet row, wrap the collaborator's name in an anchor tag pointing to that URL. If there is no link, render it as plain text.\
+2. HYDRATION GUARD: Ensure the JavaScript checks if the collaborator or institution fields are empty, safely skipping them without rendering empty placeholder markup or phantom margins.\
+3. TYPOGRAPHY & TEXT STYLING: In style.css, ensure these text elements use a font size that is clean, professional, and explicitly smaller than the '.detail-year' tag. Add an underline and hover opacity transition to the collaborator link to keep the signature editorial look consistent with the site's styling.\
+\
+In the BTO page, After image1 and image1text, Image2text is onto of the image. Same as the subsequent one below. Change all for image to be on top of the text. \
+\
+\
+\pard\tx566\tx1133\tx1700\tx2267\tx2834\tx3401\tx3968\tx4535\tx5102\tx5669\tx6236\tx6803\pardirnatural\partightenfactor0
+
+\f1\b\fs72 \cf2 Wish list\cf0 \
+
+\f0\b0\fs24 \cf2 1. Every project has an inspiration section. Where it shows maybe a quote from a book, a drawing, a painting. But thats hella romantic. Not every project has some cool inspiration. \
+Like for objects for the moment it was A tale for the Time Being. I think thats cool. \
+Somehow I think this can manifest in a floating thingy on my website. A floating brain of sorts. That is like how an idea or an inspiration floats in my head. Or maybe it is a floating notepad/sketchbook. That is slowly floating around the space. User have to clock on it to see what is it. \
+\
+2. A friend list that shows other friends website. \
+\
+3. Somehow for objects for the moment, I want to feature the book trinity gave me. But idk how yet. \
+\
+4. Perhaps the floating remarks, or maybe a section of the page could keep my own thoughts on the project. \
+\
+\
+\cf3 Title of works should be italicised. \
+\
+https://iamlearningbydesign.sg/resources/design-mindsets/\
+\pard\pardeftab720\partightenfactor0
+
+\f2 \cf0 \expnd0\expndtw0\kerning0
+Check out our process snippets on <a href="https://instagram.com">Instagram</a>
+\f0 \kerning1\expnd0\expndtw0 \
+\
+4/7/26\
+At the top of the webpage. The rectangle box containing \'93Klong Interaction Designer\'94 Can you replace that with the image inside project folder. Images/Name-card/name-card-texture-front.png. when user clicks on image, Images/Name-card/name-card-texture-back.png appears. Maintain its name-card dimension \
+\
+At the home page, there is a hyperlink called FRIENDS. Create another page that contains random balls of colors. Each ball is a button that leads to a friends website. \
+\
+In the friends page, instead of the the colourful circles that you generated. Change them to random animal emojis. And I want it to float across the whole page, not bounded to a rectangle container \
+\
+Do not enter plan mode. The header layout and name card dimensions are currently too large and overly spaced out at 100% zoom. We want to permanently match the tight, high-end look of the 75% view shown in Screenshot 2026-07-04 at 2.18.11 PM.jpg. Please update style.css:\
+\
+1. NAME CARD CONTAINER RESCALE: Find the digital name card containers ('.logo-box' and '.card-wrapper'). Lower their fixed dimensions to 'width: 245px; height: 140px;'. Ensure the internal front/back card images scale down cleanly to match.\
+2. HEADER STRUCTURE GAP REFINEMENT: Update '.header' to use 'grid-template-columns: 245px 1fr;' and reduce the 'gap' to '2rem'. Significantly reduce 'margin-bottom' from '5rem' down to '2.5rem' to pull the content up.\
+3. BIOGRAPHY TYPOGRAPHY: Reduce the '.bio-text' size from '1.4rem' down to '1.15rem' so it sits perfectly proportional to the smaller name card layout. Reduce the '.bio-box' minimum height layout requirements to fit cleanly.\
+4. GLOBAL SPACING COMPRESSION: Locate '.featured-section' and '.projects-section'. Lower their margins and top paddings (e.g., reduce '.featured-section' margin-bottom from '6rem' down to '3.5rem') to compress the empty whitespace and create a dense, editorial visual layout.\
+\
+\
+\
+\
+I realise that in objects for the moment, the accordion images for device 1 and 2 is showing but not for device 3. Checking the google sheets, it shows Section1Image, Section2Image, Section3Image, empty, where is the accordion getting its images from? \
+\
+6/7/26\
+\pard\pardeftab720\partightenfactor0
+\cf0 Hover definition for certain words: \
+Dharani  \
+Paul Coop\
+Heart Sutra\
+Great Compassionate Sutra \
+\pard\pardeftab720\partightenfactor0
+\cf0 Symbiotic ecologies\
+\
+I want to add a new micro feature. User hovers over a certain underlined word, a small card appears that explains the word. Suggest a way for me \
+\
+Do not enter plan mode. We want to implement a micro-feature that displays an elegant, floating definition card when a user hovers over specific underlined words in our text blocks. Please update style.css:\
+\
+1. TOOLTIP TRIGGER STYLING: Create a CSS class called '.custom-tooltip'. Style it with 'position: relative; display: inline-block; cursor: help; text-decoration: underline; text-decoration-style: dotted; text-underline-offset: 4px; font-weight: 500; color: inherit;'.\
+2. FLOATING CARD SYSTEM (PSEUDO-ELEMENTS): \
+   - Use the '.custom-tooltip::after' selector to generate the floating text card using 'content: attr(data-info);'.\
+   - Style this card so it has absolute positioning centered above the word ('position: absolute; bottom: 130%; left: 50%; transform: translateX(-50%);').\
+   - Give it high-end editorial styling: 'background-color: var(--text-primary); color: var(--bg-color); padding: 0.8rem 1.2rem; border-radius: 2px; font-size: 0.85rem; line-height: 1.4; width: 240px; text-align: left; box-shadow: 0 8px 24px rgba(0,0,0,0.12); z-index: 999; pointer-events: none;'.\
+3. SMOOTH FADE TRANSITION: Ensure the card is hidden by default ('opacity: 0; visibility: hidden; transition: opacity 0.25s ease, transform 0.25s ease;') and moves slightly into position when active via '.custom-tooltip:hover::after \{ opacity: 1; visibility: visible; transform: translateX(-50%) translateY(-4px); \}'.\
+4. LITTLE POINTER ARROW: Use '.custom-tooltip::before' to create a subtle downward-pointing triangle directly underneath the card floating right above the text, fading in perfectly on hover alongside the card window.\
+\
+In the objects for the moment accordion layout, can you replace the images of device Device01.jpg with accordion-device1, Device02.jpg with accordion-device2.png and Device03-01.jpg with accordion-device3. The image layout should look like in image attached accordion-img-setup.png}

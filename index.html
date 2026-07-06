@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio</title>
+    <!-- Importing modern, high-end sans-serif fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <!-- Header Section matching Klong layout -->
+      <header class="header">
+        <!-- Flippable Name Card Section -->
+        <div
+          class="name-card"
+          id="nameCard"
+          tabindex="0"
+          role="button"
+          aria-label="Klong Name Card - Click to Flip"
+        >
+          <div class="name-card-inner">
+            <div class="name-card-front">
+              <img
+                src="images/Name-card/name-card-texture-front.png"
+                alt="Klong - Front"
+              />
+            </div>
+            <div class="name-card-back">
+              <img
+                src="images/Name-card/name-card-texture-back.png"
+                alt="Klong - Back"
+              />
+            </div>
+          </div>
+        </div>
+        <div class="bio-box">
+          <p class="bio-text">
+            Designer tinkering with physical computing, interaction,
+            illustration and recently learning more about UX research.
+          </p>
+          <nav class="social-nav">
+            <a
+              href="https://www.linkedin.com/in/kong-liang/"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Linkedin</a
+            >
+            <a
+              href="https://www.instagram.com/klongbinds/"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Instagram</a
+            >
+            <a href="mailto:kongliang987@gmail.com">Email</a>
+            <a href="friends.html">Friends</a>
+          </nav>
+        </div>
+      </header>
+
+      <!-- Main Content -->
+      <main>
+        <!-- Featured Project (Hero Section) -->
+        <section id="featured-section" class="featured-section">
+          <!-- Dynamically loaded, skeleton state below -->
+          <div class="featured-loading">
+            <div class="skeleton-text-container">
+              <div class="skeleton skeleton-title"></div>
+              <div class="skeleton skeleton-year"></div>
+              <div class="skeleton skeleton-text"></div>
+              <div class="skeleton skeleton-text short"></div>
+            </div>
+            <div class="skeleton skeleton-image"></div>
+          </div>
+        </section>
+
+        <!-- Selected Projects Grid -->
+        <section class="projects-section">
+          <h2 class="section-title">Selected Projects</h2>
+          <div class="projects-grid" id="projects-grid">
+            <!-- Dynamic cards will be rendered here. Showing skeleton loader initially -->
+            <div class="card-skeleton">
+              <div class="skeleton skeleton-card-image"></div>
+              <div class="skeleton skeleton-card-title"></div>
+            </div>
+            <div class="card-skeleton">
+              <div class="skeleton skeleton-card-image"></div>
+              <div class="skeleton skeleton-card-title"></div>
+            </div>
+            <div class="card-skeleton">
+              <div class="skeleton skeleton-card-image"></div>
+              <div class="skeleton skeleton-card-title"></div>
+            </div>
+            <div class="card-skeleton">
+              <div class="skeleton skeleton-card-image"></div>
+              <div class="skeleton skeleton-card-title"></div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <!-- Footer -->
+      <footer class="footer">
+        <p>
+          &copy; <span id="current-year">2026</span> Klong. Powered by Google
+          Sheets.
+        </p>
+      </footer>
+    </div>
+
+    <!-- Project Detail Overlay (Full-Screen Sub-Page) -->
+    <div id="project-detail-overlay" class="detail-overlay">
+      <div class="detail-container">
+        <header class="detail-header">
+          <button id="close-detail-btn" class="back-button">
+            ← Back to Selected Projects
+          </button>
+        </header>
+        <div id="detail-content" class="detail-content">
+          <!-- Loaded dynamically by main.js (Supports: accordion, linear, carousel layouts) -->
+        </div>
+      </div>
+    </div>
+
+    <script src="main.js"></script>
+  </body>
+</html>
