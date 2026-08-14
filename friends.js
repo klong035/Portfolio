@@ -92,7 +92,7 @@ document.addEventListener("DOMContentLoaded", () => {
             <div class="friend-emoji" style="font-size: ${radius * 1.15}px; line-height: 1;">${emoji}</div>
             <div class="friend-info">
                 <div class="friend-name">${friend.name}</div>
-                <div class="friend-role">${friend.role}</div>
+                ${friend.role ? `<div class="friend-role">${friend.role}</div>` : ''}
             </div>
         `;
 
